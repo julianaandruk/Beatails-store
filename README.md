@@ -93,15 +93,6 @@ npm run dev
 
 5. Open in browser
 http://localhost:5173
-## 📸 Screenshots
-
-### 🏠 Home Page
-![Home Page](https://github.com/user-attachments/assets/98a1dd9f-d432-4603-b5de-443b5782bacd)
-### 🏠 Home Page
-![Home Page](https://github.com/user-attachments/assets/0c1b37af-5bcd-4b6c-92de-6c7ad457db2d)
-
-
-
 
 📌 Future Improvements
 Deployment on Render/Netlify
