@@ -1,0 +1,73 @@
+.contacts-page {
+    padding: 2rem 0;
+  }
+  
+  .contacts-page h2 {
+    color: #333;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .contacts-page .section-title {
+    background-color: #f25c48;
+    color: #fff;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+  }
+  
+  .contacts-page .contact-info p,
+  .contacts-page .contact-info a {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 0.7rem;
+  }
+  
+  .contacts-page .contact-info .icon {
+    margin-right: 8px;
+    color: #f25c48;
+  }
+  
+  .contacts-page .contact-form input,
+  .contacts-page .contact-form textarea {
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+  }
+  
+  .contacts-page .btn-main {
+    background-color: #f25c48;
+    color: #fff;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contacts-page .btn-main:hover {
+    background-color: #e04c39;
+  }
+  
+  @media (max-width: 992px) {
+    .contacts-page .row {
+      flex-direction: column;
+    }
+  
+    .contacts-page .contact-info,
+    .contacts-page .contact-form {
+      margin-bottom: 1.5rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .contacts-page h2 {
+      font-size: 1.6rem;
+    }
+  
+    .contacts-page .btn-main {
+      width: 100%;
+    }
+  }
+  

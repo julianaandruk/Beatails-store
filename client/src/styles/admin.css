@@ -1,0 +1,211 @@
+/* ✅ Admin Container */
+.admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ✅ Forma pridėti prekę */
+.admin-container .admin-form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 40px;
+}
+
+.admin-container .admin-form h5 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.admin-container .admin-form .form-label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+    color: #333;
+}
+
+.admin-container .admin-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.admin-container .admin-images img.admin-image-thumb {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-container .admin-images img.admin-image-thumb:hover {
+    transform: scale(1.06);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+
+/* ✅ Kortelės */
+.admin-container .admin-product-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.admin-container .admin-product-card:hover {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    transform: translateY(-6px);
+}
+
+.admin-container .admin-product-card img {
+    max-height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.admin-container .admin-product-card .admin-card-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.admin-container .admin-product-card .admin-card-category,
+.admin-container .admin-product-card .admin-card-colors,
+.admin-container .admin-product-card .admin-card-power,
+.admin-container .admin-product-card .admin-card-description {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.admin-container .admin-product-card .btn {
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.admin-container .admin-product-card .btn + .btn {
+    margin-left: 10px;
+}
+
+/* ✅ Mygtukai */
+.admin-container .admin-btn-save,
+.admin-container .admin-form .btn.btn-success {
+    background-color: #f25c48;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.admin-container .admin-btn-save:hover,
+.admin-container .admin-form .btn.btn-success:hover {
+    background-color: #e14c3a;
+}
+
+.admin-container .admin-btn-cancel {
+    background-color: #333;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.admin-container .admin-btn-cancel:hover {
+    background-color: #222;
+}
+
+.admin-container .btn-warning {
+    background-color: #f25c48;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.admin-container .btn-warning:hover {
+    background-color: #e14c3a;
+}
+
+.admin-container .btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.admin-container .btn-danger:hover {
+    background-color: #bb2d3b;
+}
+
+/* ✅ Specialus Redaguoti blokas */
+.admin-container .admin-product-card.editing {
+    background: #fff8f7;
+    border: 1px solid #f25c48;
+    box-shadow: 0 6px 16px rgba(242, 92, 72, 0.12);
+}
+
+/* ✅ Nuotraukų įkėlimo mygtukas */
+.admin-container .admin-upload-btn {
+    background-color: #6c757d;
+    color: #fff;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    transition: background-color 0.3s ease;
+    margin-top: 5px;
+}
+
+.admin-container .admin-upload-btn:hover {
+    background-color: #5a6268;
+}
+
+/* ✅ Select (CreatableSelect) pagerinimas */
+.admin-container .css-13cymwt-control, 
+.admin-container .css-1dimb5e-singleValue {
+    border-radius: 6px !important;
+    min-height: 40px !important;
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+}
+
+.admin-container .css-1nmdiq5-menu {
+    font-size: 0.95rem !important;
+    border-radius: 6px !important;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+    .admin-container {
+        padding: 12px;
+    }
+    .admin-container .admin-images img.admin-image-thumb {
+        width: 80px;
+        height: 80px;
+    }
+    .admin-container .admin-product-card img {
+        max-height: 150px;
+    }
+}

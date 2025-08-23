@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #f1e7e0;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #f1e7e0;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+
+
+/* Layout */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+
+
+/* Footer visada apačioje */
+footer {
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.9rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Page container */
+.page-content {
+  flex: 1;
+  padding: 20px;
+}
+
+
+.footer-gradient {
+  background: #333;
+}
+
+.social-icon {
+  color: #ffffff;
+  font-size: 1.8rem;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #ddddff;
+}
+
+@media (max-width: 767px) {
+  .text-md-end {
+    text-align: center !important;
+  }
+}
+@media (max-width: 767px) {
+  .footer-gradient .col-md-4 {
+    text-align: center;
+    align-items: center !important;
+    justify-content: center !important;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+
+
+.bestsellers-section .card img {
+  object-fit: cover;
+  height: 220px;
+}
+
+
+
+.bestseller-carousel {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding: 20px 0;
+  margin: 0 auto;
+  max-width: 1000px; /* tinka 3 kortelėms */
+  background: transparent;
+  position: relative;
+}
+
+.bestseller-track {
+  display: flex;
+  gap: 1.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.bestseller-track > .card {
+  flex: 0 0 auto;
+  min-width: 300px;
+  max-width: 300px;
+  scroll-snap-align: start;
+  border-radius: 20px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2); /* stipresnis šešėlis */
+  border: none;
+  overflow: hidden;
+  background: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bestseller-track > .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.25);
+}
+
+.bestseller-carousel::-webkit-scrollbar {
+  height: 8px;
+}
+
+.bestseller-carousel::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 100, 100, 0.4);
+  border-radius: 4px;
+}
+
+.bestseller-carousel::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.products-page {
+  background-color: white;
+}
+
+.products-filters {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.product-card {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+.product-img {
+  height: 240px;
+  object-fit: cover;
+}
+
+.product-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.product-card .card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.product-details-page {
+  background-color: #ffffff;
+  padding-bottom: 40px;
+}
+
+.product-details-page h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.product-details-page p {
+  font-size: 1rem;
+  color: #555555;
+}
+.btn-brown {
+  background-color: #6b3f3f;
+  color: white;
+  border: none;
+}
+
+.btn-brown:hover {
+  background-color: #7a504f;
+  color: white;
+}
+
+/* 🧾 Užsakymų kortelės */
+
+.order-card {
+  background-color: #f9f5f1;
+  border-radius: 12px;
+  border: 1px solid #e0ddd7;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 320px; /* VISOS vienodo aukščio */
+}
+
+.order-header {
+  background-color: #6b3f3f;
+  color: #fff;
+  font-weight: 600;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  padding: 12px 16px;
+  font-size: 1rem;
+}
+
+.order-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.order-item {
+  font-size: 0.95rem;
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-label {
+  font-weight: 600;
+}
+
+.order-comment {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #6c757d;
+  padding: 10px 16px;
+}
+
+.order-footer {
+  text-align: right;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #333;
+  padding: 12px 16px;
+  border-top: 1px solid #e0ddd7;
+}

@@ -1,0 +1,55 @@
+.favorites-page .section-title {
+    background-color: #f25c48;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 1.3rem;
+    font-weight: bold;
+  }
+  
+  .favorite-card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+  }
+  
+  .favorite-card:hover {
+    transform: scale(1.02);
+  }
+  
+  .favorite-card .product-img {
+    height: 220px;
+    object-fit: cover;
+  }
+  
+  .favorite-card .card-body {
+    background-color: #fff;
+    color: #333;
+  }
+  
+  .favorite-card .card-title {
+    color: #333;
+    font-size: 1.1rem;
+  }
+  
+  .favorite-card .card-text {
+    color: #555;
+    font-size: 0.95rem;
+  }
+  
+  .btn-secondary {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-secondary:hover {
+    background-color: #555;
+    color: #fff;
+  }
+  

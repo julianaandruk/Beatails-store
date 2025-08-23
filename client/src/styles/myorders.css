@@ -1,0 +1,94 @@
+/* My Orders page styles */
+.myorders-page {
+    padding-bottom: 40px;
+  }
+  
+  .myorders-page .page-title {
+    color: #333 !important;
+    font-weight: 700 !important;
+    margin-bottom: 20px !important;
+    text-align: center !important;
+  }
+  
+  .order-card {
+    border: 1px solid #f1f1f1 !important;
+    border-radius: 8px !important;
+    background-color: #fff !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .order-header {
+    background-color: #f25c48 !important;
+    color: #fff !important;
+    padding: 12px 16px;
+    font-weight: 600;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .order-list {
+    list-style: none;
+    padding: 16px;
+    margin: 0;
+    flex-grow: 1;
+  }
+  
+  .order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #333 !important;
+  }
+  
+  .order-item .order-label {
+    font-weight: 600;
+    margin-right: 8px;
+    color: #333 !important;
+  }
+  
+  .order-comment {
+    background-color: #fdf0ef !important;
+    color: #f25c48 !important;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+  }
+  
+  .order-footer {
+    background-color: #333 !important;
+    padding: 12px 16px;
+    border-top: 1px solid #eee !important;
+    font-weight: 600;
+    color: #f25c48 !important;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    text-align: right;
+  }
+  
+  
+  .text-primary {
+    color: #f25c48 !important;
+  }
+  
+  /* Responsive tweaks */
+  @media (max-width: 768px) {
+    .order-card {
+      font-size: 0.95rem;
+    }
+  
+    .order-header {
+      font-size: 0.95rem;
+    }
+  
+    .order-footer {
+      font-size: 1rem;
+    }
+  }
+  

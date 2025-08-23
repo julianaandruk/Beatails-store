@@ -1,0 +1,81 @@
+.topbar {
+  background-color: #333;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  border-bottom: 1px solid #555;
+  padding: 8px 0;
+}
+
+.topbar .form-control {
+  border-radius: 4px 0 0 4px;
+}
+
+.topbar .form-select {
+  min-width: 200px;
+}
+
+.topbar .btn-search {
+  background-color: #f25c48;
+  border: none;
+  color: white;
+  padding: 0 20px;
+  border-radius: 0 4px 4px 0;
+}
+
+.topbar .btn-search:hover {
+  background-color: #e14e3c;
+}
+
+.autocomplete-suggestions {
+  position: absolute;
+  top: 100%;
+  z-index: 1000;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.autocomplete-suggestions .list-group-item {
+  cursor: pointer;
+}
+
+.topbar .btn-auth {
+  border: 1px solid #f25c48;
+  color: #f25c48;
+  background-color: transparent;
+}
+
+.topbar .btn-auth:hover {
+  background-color: #f25c48;
+  color: white;
+}
+
+/* Responsive — ant mažų ekranų paieška eina į kitą eilutę */
+@media (max-width: 768px) {
+  .topbar .container {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+  }
+
+  .topbar form.input-group {
+      width: 100% !important;
+  }
+
+  .topbar .form-select {
+      min-width: auto;
+  }
+
+  .topbar .d-flex.align-items-center.gap-4 {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      width: 100%;
+  }
+
+  .topbar .d-flex.align-items-center {
+      justify-content: space-between;
+      width: 100%;
+  }
+}

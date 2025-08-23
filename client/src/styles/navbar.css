@@ -1,0 +1,29 @@
+.navbar {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar-nav .nav-link {
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #f25c48;
+}
+
+.active-nav {
+  background-color: #f25c48 !important;
+  color: white !important;
+  border-radius: 5px;
+  padding: 6px 12px;
+}
+
+/* Responsive: kad ant mobile išsidėstytų gražiai */
+@media (max-width: 768px) {
+  .navbar-nav {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+  }
+}

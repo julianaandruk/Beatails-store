@@ -1,0 +1,191 @@
+/* Bendri nustatymai */
+.products-page {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+.products-page h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Filtrų panelė */
+.filters-sidebar {
+    background-color: #f9f9f9 !important;
+    padding: 20px !important;
+    border-radius: 8px !important;
+    border: 1px solid #ddd !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05) !important;
+    position: sticky !important;
+    top: 90px !important;
+    z-index: 1;
+}
+
+.filters-sidebar h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Produktų kortelės */
+.products-grid .card,
+.product-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border: none;
+}
+
+.products-grid .card:hover,
+.product-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.product-img {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.product-card .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+}
+
+.product-card .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.product-card .btn-main {
+    margin-top: auto;
+}
+
+/* Spalvų filtrai */
+.btn-color-circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #999;
+    cursor: pointer;
+    transition: transform 0.2s, border 0.2s;
+}
+
+.btn-color-circle:hover {
+    transform: scale(1.1);
+    border-color: #f25c48;
+}
+
+.btn-color-circle.active {
+    border-color: #f25c48;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Pagrindinis mygtukas */
+.btn-main {
+    background-color: #f25c48 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 10px 16px !important;
+    transition: background-color 0.3s ease, transform 0.2s ease !important;
+    font-size: 1rem !important;
+}
+
+.btn-main:hover {
+    background-color: #e14a39;
+    transform: translateY(-1px);
+}
+
+/* Paieškos laukelis */
+.products-page input[type="text"] {
+    border-radius: 6px !important;
+    border: 1px solid #ddd !important;
+    padding: 12px 14px !important;
+    font-size: 1rem !important;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Pagination */
+.pagination .page-link {
+    color: #333;
+    border-radius: 6px;
+    margin: 0 3px;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-size: 1rem;
+    padding: 8px 14px;
+}
+
+.pagination .page-link:hover {
+    background-color: #f25c48;
+    color: #fff;
+    border-color: #f25c48;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #f25c48;
+    border-color: #f25c48;
+    color: #fff;
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #aaa;
+    pointer-events: none;
+    background-color: #f9f9f9;
+    border-color: #ddd;
+}
+
+/* Modal mygtukai */
+.modal-footer .btn-secondary {
+    background-color: #ddd;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.modal-footer .btn-secondary:hover {
+    background-color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    /* Filtras tampa paslepiamas / atidaromas */
+    .filters-sidebar {
+        position: static !important;
+        top: auto !important;
+        z-index: auto;
+        margin-bottom: 20px;
+        display: none; /* default: paslėptas */
+    }
+
+    .filters-sidebar.show {
+        display: block !important;
+    }
+
+    .products-page input[type="text"] {
+        margin-bottom: 10px;
+    }
+
+    .btn-color {
+        padding: 5px 10px;
+        font-size: 0.9rem;
+    }
+
+    .btn-main {
+        font-size: 0.95rem;
+        padding: 8px 14px;
+    }
+
+    .pagination .page-link {
+        font-size: 0.95rem;
+        padding: 6px 10px;
+    }
+}

@@ -1,0 +1,49 @@
+/* CTA sekcija */
+.cta-section {
+    background-color: #f06b5a; /* coral */
+    color: #333; /* tekstas tamsus */
+  }
+  
+  .cta-section input.form-control {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+  }
+  
+  .cta-section .btn-main {
+    background-color: #333 !important;
+    color: #f25c48 !important;
+    border: 2px solid #333 !important;
+    transition: all 0.2s ease !important;
+  }
+  
+  .cta-section .btn-main:hover {
+    background-color: #444 !important;
+    color: #f25c48 !important;
+  }
+  
+  /* Bendri mygtukai */
+  .btn-main {
+    background-color: #f25c48;
+    color: #fff;
+    border: none;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-main:hover {
+    background-color: #d84c3d;
+    color: #fff;
+  }
+  
+  /* Outline mygtukai (pvz., "Įsigyti") */
+  .btn-outline-main {
+    color: #f25c48 !important;
+    border: 1px solid #f25c48 !important;
+    background-color: transparent !important;
+    transition: all 0.2s ease !important;
+  }
+  
+  .btn-outline-main:hover {
+    background-color: #f25c48 !important;
+    color: #fff !important;
+  }
